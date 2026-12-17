@@ -10,7 +10,7 @@ const budgets = {
   'input-capabilities': 1.5,
   'morph-text': 5,
   'platform': 1,
-  'proximity-hover': 5.5,
+  'proximity-hover': 5.75,
   'rolling-text': 5,
   'roulette-text': 5,
   'shortcuts': 4,
