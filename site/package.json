@@ -15,7 +15,7 @@
     "@guillemservera/react-details": "workspace:*",
     "@guillemservera/vue-details": "workspace:*",
     "@tanstack/react-virtual": "^3.14.13",
-    "@tanstack/vue-virtual": "^3.13.39",
+    "@tanstack/vue-virtual": "^3.14.4",
     "astro": "^7.5.2",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
